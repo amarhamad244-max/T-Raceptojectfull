@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1299418465",
+    "project_id": "t-raceptoject",
+    "storage_bucket": "t-raceptoject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1299418465:android:6e24b63c5020afbfe98920",
+        "android_client_info": {
+          "package_name": "com.example.motocross"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYLK0qu2aDBKkCZHO387gKPXVB8W3R7-4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnReturn"
+            style="@style/ButtonBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Back" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="26dp"
+                android:layout_marginEnd="10dp"
+                android:background="@color/orange" />
+
+            <TextView
+                android:text="Book a Service"
+                style="@style/Headline"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/Muted"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cleaning, part installing or tuning." />
+
+        <TextView style="@style/InputLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Service" />
+        <Spinner
+            android:id="@+id/spinService"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_input"
+            android:paddingStart="6dp"
+            android:popupBackground="@color/surface" />
+
+        <TextView style="@style/InputLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Your bike" />
+        <EditText
+            android:id="@+id/edtBike"
+            style="@style/Input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="e.g. KTM 250 SX-F"
+            android:inputType="text" />
+
+        <TextView style="@style/InputLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Date" />
+        <Button
+            android:id="@+id/btnDate"
+            style="@style/ButtonSecondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:text="Pick a date" />
+
+        <TextView style="@style/InputLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Note" />
+        <EditText
+            android:id="@+id/edtNote"
+            style="@style/Input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top"
+            android:hint="Which part, what problem..."
+            android:inputType="textMultiLine"
+            android:minLines="3" />
+
+        <Button
+            android:id="@+id/btnSubmit"
+            style="@style/ButtonPrimary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Send Booking  →" />
+    </LinearLayout>
+</ScrollView>

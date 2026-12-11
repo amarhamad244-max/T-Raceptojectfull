@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colors from the Stitch design (THROTTLE design system) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg">#111315</color>            <!-- Deep Carbon: screen background -->
+    <color name="surface">#181B1E</color>       <!-- Matte Asphalt: cards -->
+    <color name="surface_high">#202429</color>  <!-- raised cards -->
+    <color name="input_bg">#14171A</color>      <!-- text fields -->
+    <color name="line">#2A2E33</color>          <!-- Machined Alloy: borders -->
+
+    <color name="orange">#FF4500</color>        <!-- Ignition Orange: main buttons, prices -->
+    <color name="volt">#CCFF00</color>          <!-- Kinetic Volt: badges, status -->
+    <color name="cyan">#38BDF8</color>          <!-- Aero Cyan: info -->
+    <color name="danger">#DC2626</color>
+    <color name="danger_bg">#2A1215</color>
+
+    <color name="text">#F3F4F6</color>
+    <color name="text_muted">#8E96A0</color>
+    <color name="text_hint">#5A626C</color>
+</resources>

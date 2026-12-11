@@ -1,0 +1,32 @@
+<resources>
+    <!-- Dark theme that matches the Stitch design -->
+    <style name="Base.Theme.TRaceptoject" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/orange</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <item name="colorSecondary">@color/volt</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:textColor">@color/text</item>
+        <item name="android:textColorHint">@color/text_hint</item>
+        <item name="android:fontFamily">@font/hanken_grotesk</item>
+        <item name="fontFamily">@font/hanken_grotesk</item>
+        <!-- Sharp corners everywhere (0dp), like the design -->
+        <item name="shapeAppearanceSmallComponent">@style/SharpShape</item>
+        <item name="shapeAppearanceMediumComponent">@style/SharpShape</item>
+        <item name="shapeAppearanceLargeComponent">@style/SharpShape</item>
+        <item name="shapeAppearanceCornerSmall">@style/SharpShape</item>
+        <item name="shapeAppearanceCornerMedium">@style/SharpShape</item>
+        <item name="shapeAppearanceCornerLarge">@style/SharpShape</item>
+        <item name="shapeAppearanceCornerExtraLarge">@style/SharpShape</item>
+    </style>
+
+    <style name="Theme.TRaceptoject" parent="Base.Theme.TRaceptoject" />
+
+    <style name="SharpShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">0dp</item>
+    </style>
+</resources>
